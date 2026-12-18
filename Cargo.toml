@@ -1,0 +1,13 @@
+[package]
+name = "log-shipper"
+version = "1.0.0"
+edition = "2021"
+description = "Contoso Log Shipper: ships audit logs from Contoso services to the log store (PSM demonstration code)."
+license = "LicenseRef-Contoso-Proprietary"
+publish = false
+
+[dependencies]
+log = "0.4.22"
+serde = { version = "1.0.210", features = ["derive"] }
+serde_json = "1.0.128"
+time = "0.1.45"
